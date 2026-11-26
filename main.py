@@ -13,7 +13,8 @@ import os
 ENTRY = (
     "The boy who carried water up three flights every morning for his "
     "grandmother finally heard her tell the neighbour, 'He never once "
-    "complained,' and stood a little taller on the landing."
+    "complained,' and climbed the last flight with the bucket suddenly "
+    "lighter in his hand."
 )
 
 
